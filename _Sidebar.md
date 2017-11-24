@@ -1,1 +1,1 @@
-(e.g., [GitHub](https://github.com/))
+Námsefni áfangans((e.g., [GitHub](http://www.education.rec.ri.cmu.edu/previews/robot_c_products/teaching_rc_cortex_v2)
