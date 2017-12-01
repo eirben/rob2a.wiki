@@ -2,3 +2,4 @@
 
  [[Nokkur góð ráð við forritun og lausnaraðferðir|Nokkur góð ráð við forritun og lausnaraðferðir]]
 
+ [[Liðsandi|Nokkur góð ráð við forritun og lausnaraðferðir]]
