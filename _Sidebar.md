@@ -3,3 +3,4 @@
  [[Nokkur góð ráð við forritun og lausnaraðferðir|Nokkur góð ráð við forritun og lausnaraðferðir]]
 
 [Liðsandi](/eirben/rob2a/blob/master/glaerur/Liðsandi.pdf "Liðsandi PDF")
+[Verkefnastjórnun](/eirben/rob2a/blob/master/glaerur/Verkefnastjórnun.pdf "Liðsandi PDF")
