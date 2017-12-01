@@ -2,4 +2,4 @@
 
  [[Nokkur góð ráð við forritun og lausnaraðferðir|Nokkur góð ráð við forritun og lausnaraðferðir]]
 
- [[Liðsandi|Liðsandi.pdf]]
+[Project Presentation](files/Liðsandi.pdf "Liðsandi PDF")
