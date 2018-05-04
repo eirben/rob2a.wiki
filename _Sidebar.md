@@ -8,4 +8,4 @@
 
 [VEX EDR tölvan](/eirben/rob2a/blob/master/276-2194-Rev1-PINOUT.PDF "VEX EDR PORT PDF")
 [VEX EDR bilana leit](/eirben/rob2a/blob/master/VEX-Robot-Troubleshooting-Flowchart-20140430.pdf "VEX EDR bilanna leit PDF")
-[VEX EDR tölvan](/eirben/rob2a/blob/master/276-2194-Rev1-PINOUT.PDF "VEX EDR notkunnar leiðbeiningar")
+[VEX EDR notkunn](/eirben/rob2a/blob/master/VEXnet-UserGuide.pdf "VEX EDR notkunnar leiðbeiningar")
