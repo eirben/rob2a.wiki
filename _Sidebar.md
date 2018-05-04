@@ -5,3 +5,5 @@
 [Liðsandi](/eirben/rob2a/blob/master/glaerur/Liðsandi.pdf "Liðsandi PDF")
 
 [Verkefnastjórnun](/eirben/rob2a/blob/master/glaerur/Verkefnastjórnun.pdf "Liðsandi PDF")
+
+[Liðsandi](/eirben/rob2a/blob/master/276-2194-Rev1-PINOUT "VEX EDR PORT PDF")
