@@ -1,4 +1,4 @@
-[Námsefni áfangans](http://www.education.rec.ri.cmu.edu/previews/robot_c_products/teaching_rc_cortex_v2)
+[Námsefni áfangans](http://cmra.rec.ri.cmu.edu/previews/robot_c_products/teaching_rc_cortex_v2/)
 
 [Forritun og lausnaraðferðir](/eirben/rob2a/blob/master/glaerur/lausnaradferdir.pdf "Lausnaraðferðir")
 
